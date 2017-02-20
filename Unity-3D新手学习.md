@@ -1,0 +1,8 @@
+* 1. 加载进度条实现方案： [link](http://blog.csdn.net/qq18052887/article/details/50456480); [link](http://www.xuanyusong.com/archives/2764)
+* 2. Unity 3D制作2D游戏的几种方法
+    * 1.使用本身UGUI.
+    * 2.把摄像机的投影改为正交投影,不考虑Z轴.
+    * 3.使用Untiy自身的2D模式.
+    * 4.使用2D TooKit插件.
+
+* 3.混淆[link](http://www.xuanyusong.com/archives/2664);
