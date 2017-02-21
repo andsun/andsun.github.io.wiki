@@ -6,3 +6,4 @@
     * 4.使用2D TooKit插件.
 
 * 3.混淆[link](http://www.xuanyusong.com/archives/2664);
+* 4.工具比较:GoKit/LeanTween/ITween/HotTween/ToTween:[link](http://blog.csdn.net/kaitiren/article/details/46789367)
