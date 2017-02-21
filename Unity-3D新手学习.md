@@ -7,3 +7,4 @@
 
 * 3.混淆[link](http://www.xuanyusong.com/archives/2664);
 * 4.工具比较:GoKit/LeanTween/ITween/HotTween/ToTween:[link](http://blog.csdn.net/kaitiren/article/details/46789367)
+* 5.unity shader入门精要：链接：http://pan.baidu.com/s/1nv99CoT 密码：92zd
