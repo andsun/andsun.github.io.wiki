@@ -8,3 +8,5 @@
 * 3.混淆[link](http://www.xuanyusong.com/archives/2664);
 * 4.工具比较:GoKit/LeanTween/ITween/HotTween/ToTween:[link](http://blog.csdn.net/kaitiren/article/details/46789367)
 * 5.unity shader入门精要：链接：http://pan.baidu.com/s/1nv99CoT 密码：92zd
+* 6.Unity3D核心 Component：[link](http://www.open-open.com/lib/view/open1455675945058.html);
+* 7.Unity的脚本生命周期：[link](http://blog.csdn.net//likendsl/article/details/50248245);
