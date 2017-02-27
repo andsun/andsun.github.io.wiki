@@ -1,3 +1,4 @@
+* 0.Unity基础：[Link](http://www.jianshu.com/c/862ee8169b65) 
 * 1. 加载进度条实现方案： [link](http://blog.csdn.net/qq18052887/article/details/50456480); [link](http://www.xuanyusong.com/archives/2764)
 * 2. Unity 3D制作2D游戏的几种方法
     * 1.使用本身UGUI.
@@ -10,3 +11,4 @@
 * 5.unity shader入门精要：链接：http://pan.baidu.com/s/1nv99CoT 密码：92zd
 * 6.Unity3D核心 Component：[link](http://www.open-open.com/lib/view/open1455675945058.html);
 * 7.Unity的脚本生命周期：[link](http://blog.csdn.net//likendsl/article/details/50248245);
+* 8.Unity的GUILayout：[Link](http://blog.csdn.net/likendsl/article/details/50254827);
