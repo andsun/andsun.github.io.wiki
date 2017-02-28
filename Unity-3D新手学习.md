@@ -12,3 +12,4 @@
 * 6.Unity3D核心 Component：[link](http://www.open-open.com/lib/view/open1455675945058.html);
 * 7.Unity的脚本生命周期：[link](http://blog.csdn.net//likendsl/article/details/50248245);
 * 8.Unity的GUILayout：[Link](http://blog.csdn.net/likendsl/article/details/50254827);
+* 9.Unity学习路线：[link](http://www.jianshu.com/p/67766ac12f27)
