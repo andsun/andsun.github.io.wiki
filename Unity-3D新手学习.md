@@ -13,3 +13,7 @@
 * 7.Unity的脚本生命周期：[link](http://blog.csdn.net//likendsl/article/details/50248245);
 * 8.Unity的GUILayout：[Link](http://blog.csdn.net/likendsl/article/details/50254827);
 * 9.Unity学习路线：[link](http://www.jianshu.com/p/67766ac12f27)
+
+
+##代码片段
+* (GameObject)Instantiate();   改成 Instantiate() as Game Object; 好处是-->强转的时候不会报错；
