@@ -16,6 +16,7 @@
 
 * mac下实现unity的多开：[link](http://blog.csdn.net/a351945755/article/details/51706674);
 * unity实现Android多分辨率适配[see](http://blog.csdn.net/a351945755/article/details/51735080);
+* C#获取本地网络状态[see detail](http://www.cnblogs.com/taixihuase/p/5605113.html);
 
 
 ##代码片段
