@@ -22,3 +22,4 @@
 * (GameObject)Instantiate();   改成 Instantiate() as Game Object; 好处是-->强转的时候不会报错；
 * if(Obj != null){},在unity4.0以后可以简写成if(obj){};
 * Invoke & Coroutin[link]{http://blog.csdn.net/a351945755/article/details/33738231} [link](http://blog.csdn.net/kitok/article/details/52180204);
+* svn过滤文件：old：*.o *.lo *.la *.al .[0-9]* *.a *.pyc *.pyo *.rej *~ #*# .#* .*.swp .DS_Store  new:*.o,*.lo,*.la,*.al,.libs,*.so,*.so.[0-9]*,*.a,*.pyc,*.pyo,*.rej,*~,#*#,.#*,.*.swp,.DS_Store,.DS_Store?,*.svd,*.userprefs,*.csproj,*.pidb,*.suo,*.sln,*.user,*.unityproj,*.booproj,._*,.Spotlight-V100,.Trashes,ehthumbs.db,Thumbs.db,Library,Temp,obj,Temp/,Library/,ExportedObj/,obj/
