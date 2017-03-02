@@ -14,6 +14,11 @@
 * 8.Unity的GUILayout：[Link](http://blog.csdn.net/likendsl/article/details/50254827);
 * 9.Unity学习路线：[link](http://www.jianshu.com/p/67766ac12f27)
 
+* mac下实现unity的多开：[link](http://blog.csdn.net/a351945755/article/details/51706674);
+* unity实现Android多分辨率适配[see](http://blog.csdn.net/a351945755/article/details/51735080);
+
 
 ##代码片段
 * (GameObject)Instantiate();   改成 Instantiate() as Game Object; 好处是-->强转的时候不会报错；
+* if(Obj != null){},在unity4.0以后可以简写成if(obj){};
+* Invoke & Coroutin[link]{http://blog.csdn.net/a351945755/article/details/33738231} [link](http://blog.csdn.net/kitok/article/details/52180204);
