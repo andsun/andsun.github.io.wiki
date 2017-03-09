@@ -18,6 +18,7 @@
 * unity实现Android多分辨率适配[see](http://blog.csdn.net/a351945755/article/details/51735080);
 * C#获取本地网络状态[see detail](http://www.cnblogs.com/taixihuase/p/5605113.html);
 * Unity打印log到控制台或者屏幕[see detail](http://blog.csdn.net/cartzhang/article/details/49818953);
+* Unity文件路径解析了解：[Detail](http://www.360doc.com/content/15/0701/16/12282510_481947601.shtml);
 
 
 ##代码片段
