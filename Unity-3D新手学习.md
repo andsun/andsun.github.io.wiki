@@ -21,7 +21,7 @@
 * Unity文件路径解析了解：[Detail](http://www.360doc.com/content/15/0701/16/12282510_481947601.shtm)
 * Unity C# 解析json文件，有两个库：litjson和Newtonsoft.json： [detail](http://www.cnblogs.com/freshman0216/p/4161800.html) 和 [detal](http://www.cnblogs.com/DomoYao/p/Json.html) 和 [detail](http://www.jianshu.com/p/aa0c10aca5cc) 和[detail](?)
 * Unity set android sdk,build faile[detail](http://stackoverflow.com/questions/42538433/not-finding-android-sdk-unity#)google search:unity Invalid command android mac
-* Unity android ios sdk [detail](http://www.jianshu.com/p/fa133b61fdf8);
+* Unity android ios sdk [detail](http://www.jianshu.com/p/fa133b61fdf8) [detail](http://www.xuanyusong.com/archives/676);
 
 ##代码片段
 * (GameObject)Instantiate();   改成 Instantiate() as Game Object; 好处是-->强转的时候不会报错；
