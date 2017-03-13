@@ -18,7 +18,7 @@
 * unity实现Android多分辨率适配[see](http://blog.csdn.net/a351945755/article/details/51735080);
 * C#获取本地网络状态[see detail](http://www.cnblogs.com/taixihuase/p/5605113.html);
 * Unity打印log到控制台或者屏幕[see detail](http://blog.csdn.net/cartzhang/article/details/49818953);
-* Unity文件路径解析了解：[Detail](http://www.360doc.com/content/15/0701/16/12282510_481947601.shtm
+* Unity文件路径解析了解：[Detail](http://www.360doc.com/content/15/0701/16/12282510_481947601.shtm)
 * Unity C# 解析json文件，有两个库：litjson和Newtonsoft.json： [detail](http://www.cnblogs.com/freshman0216/p/4161800.html) 和 [detal](http://www.cnblogs.com/DomoYao/p/Json.html) 和 [detail](http://www.jianshu.com/p/aa0c10aca5cc) 和[detail](?)
 * Unity set android sdk,build faile[detail](http://stackoverflow.com/questions/42538433/not-finding-android-sdk-unity#)
 
