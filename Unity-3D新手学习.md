@@ -24,6 +24,9 @@
 * Unity android ios sdk [detail](http://www.jianshu.com/p/fa133b61fdf8) [detail](http://www.xuanyusong.com/archives/676);
 * Unity遍历所选文件夹中包含某后缀名的文件路径 [DETAIL](http://blog.csdn.net/liqiangeastsun/article/details/42124283);
 * 集成facebook的sdk和firebase，一定要保证里面android相关sdk版本一致，删除重复的jar和aar；
+* visualstudio tools for unity [display](https://msdn.microsoft.com/zh-cn/library/dn940020.aspx);
+* unity preferences set[doc](https://docs.unity3d.com/Manual/Preferences.html)
+
 
 
 ##代码片段
