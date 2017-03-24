@@ -26,7 +26,7 @@
 * 集成facebook的sdk和firebase，一定要保证里面android相关sdk版本一致，删除重复的jar和aar；
 * visualstudio tools for unity [display](https://msdn.microsoft.com/zh-cn/library/dn940020.aspx);
 * unity preferences set[doc](https://docs.unity3d.com/Manual/Preferences.html)
-
+* Ugui onclick[](http://blog.csdn.net/baidu_28955655/article/details/51387446)
 
 
 ##代码片段
