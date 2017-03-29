@@ -29,6 +29,7 @@
 * Ugui onclick[link](http://blog.csdn.net/baidu_28955655/article/details/51387446)
 * Unity 四分图二分图[link](http://lib.csdn.net/article/unity3d/24536?knId=1267)
 * Unity 协程 [link](http://lib.csdn.net/article/unity3d/56376?knId=1267)
+* UGUI 美术字体[link](http://lib.csdn.net/article/unity3d/38449?knId=1269);
 
 
 ##代码片段
