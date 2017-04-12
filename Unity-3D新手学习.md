@@ -31,6 +31,8 @@
 * Unity 协程 [link](http://lib.csdn.net/article/unity3d/56376?knId=1267)
 * UGUI 美术字体[link](http://lib.csdn.net/article/unity3d/38449?knId=1269);
 * Unity change scenes [look](http://www.cnblogs.com/zsb517/p/4113538.html)
+* unity 富文本 [link](https://docs.unity3d.com/Manual/StyledText.html);
+* unity 打字机效果 [link](https://github.com/synchrok/TypeText);
 
 
 ##代码片段
