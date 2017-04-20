@@ -34,7 +34,7 @@
 * unity 富文本 [link](https://docs.unity3d.com/Manual/StyledText.html);
 * unity 打字机效果 [link](https://github.com/synchrok/TypeText);
 * 自定义MenuItem[link](http://blog.csdn.net/zw514159799/article/details/50775502);
-* 拓展Inspector[link](http://blog.csdn.net/puppet_master/article/details/51012298);
+* 拓展Inspector[link](http://blog.csdn.net/puppet_master/article/details/51012298) & [link](http://blog.csdn.net/baidu_16312167/article/details/52089745);
 
 
 ##代码片段
