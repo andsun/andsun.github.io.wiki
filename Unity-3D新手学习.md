@@ -33,6 +33,7 @@
 * Unity change scenes [look](http://www.cnblogs.com/zsb517/p/4113538.html)
 * unity 富文本 [link](https://docs.unity3d.com/Manual/StyledText.html);
 * unity 打字机效果 [link](https://github.com/synchrok/TypeText);
+* 自定义MenuItem[link](http://blog.csdn.net/zw514159799/article/details/50775502);
 
 
 ##代码片段
